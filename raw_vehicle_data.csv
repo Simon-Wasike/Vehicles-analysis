@@ -1,0 +1,301 @@
+vehicle_type,manufacturer,colour,country_of_manufacture,date_of_manufacture,engine_capacity,number_of_doors,number_of_seats,units_sold
+Van,Kia,Blue,Germany,31/02/2019,,2,4,931
+Van,BMW,Orange,Japan,24/10/2017,,4,7,325
+Coupe,Hyundai,White,South Korea,25/10/2017,1.5,4,4,124
+,,Orange,Germany,28/04/2019,,2,7,854
+SUV,Tesla,Green,UK,01/05/2021,2,3,7,846
+SUV,Ford,Green,UK,17/06/2018,1.5,5,,992
+,,Red,Germany,18/06/2018,3,2,7,529
+Van,BMW,Yellow,USA,13/02/2012,1.2,3,2,647
+Wagon,BMW,Orange,United Kingdom,01/05/2010,1,3,,584
+Convertible,Honda,Blue,France,13/05/2014,1.5,3,5,472
+Coupe,Hyundai,Silver,Japan,03/08/2021,,2,2,909
+Coupe,,Silver,Italy,19/04/2008,,2,4,398
+Truck,Honda,Orange,Italy,20-14-2020,1.6,5,5,758
+,Chevrolet,Yellow,USA,24/10/2017,2.2,5,2,456
+Coupe,BMW,Yellow,Japan,20-14-2020,2.5,2,2,99
+Coupe,Kia,Green,USA,03/06/2006,1.2,4,2,944
+Coupe,Kia,Black,USA,26/03/2016,1.6,3,4,587
+Convertible,Hyundai,Silver,Germany,15/12/2024,,5,4,896
+,Volkswagen,Orange,UK,26/06/2007,1.5,2,5,366
+Convertible,Tesla,Black,Germany,27/07/2007,1.5,3,,398
+SUV,Tesla,Black,Italy,10/08/2010,1.5,5,4,526
+Wagon,,Yellow,Japan,16/01/2025,,4,,464
+SUV,Hyundai,Blue,Japan,15/07/2024,2.2,2,7,954
+Van,Hyundai,Silver,United Kingdom,20-14-2020,2.2,2,7,217
+,Nissan,White,Japan,31/02/2019,2,4,2,613
+Coupe,Kia,Silver,United Kingdom,28/12/2014,2.2,5,,776
+,Ford,White,Germany,15/01/2013,1.6,3,,635
+Wagon,Nissan,Black,,28/06/2022,,3,4,744
+Sedan,,Blue,UK,09/05/2013,1.2,4,5,698
+Coupe,Hyundai,Orange,,20/05/2020,N/A,2,5,333
+Truck,Ford,White,Germany,16/06/2018,1.6,3,7,443
+,Volkswagen,Silver,Japan,20-14-2020,3,4,5,147
+Convertible,Ford,Silver,Italy,27/07/2014,1.2,5,7,0
+SUV,Tesla,Blue,USA,18/11/2015,2.2,3,,224
+SUV,BMW,Silver,USA,29/03/2022,1.5,2,7,567
+SUV,Ford,Silver,,12/05/2021,2.2,4,,752
+Truck,Nissan,Black,Japan,20/06/2005,1.2,3,,31
+Sedan,Hyundai,Green,France,20/06/2011,1.2,2,,66
+Sedan,Volkswagen,Green,,22/04/2020,,4,7,158
+Sedan,,Orange,South Korea,24/02/2006,1.6,4,2,451
+Truck,BMW,Red,,09/07/2016,,3,7,666
+SUV,,Orange,,15/08/2022,3,2,5,601
+,Volkswagen,Blue,Germany,17/04/2007,3,3,5,320
+Convertible,Kia,Blue,Germany,12/03/2012,2,4,5,387
+Truck,Ford,Blue,USA,28/04/2009,1.2,2,4,751
+Coupe,Nissan,Green,Japan,11/02/2011,2.2,5,,548
+Hatchback,Volkswagen,White,,13/05/2013,,3,7,24
+Convertible,Volkswagen,Orange,Germany,16/04/2014,1.6,4,2,666
+Convertible,Chevrolet,White,France,11/12/2013,,3,2,308
+Wagon,Honda,White,Japan,18/04/2023,2,2,5,709
+SUV,Volkswagen,Black,,26/09/2018,1.5,4,4,245
+,Hyundai,Green,USA,20/04/2024,2.2,2,7,0
+,BMW,White,Germany,11/08/2012,N/A,3,,572
+Wagon,,Green,Japan,19/07/2015,2,5,5,149
+SUV,,Orange,France,20/11/2019,3,3,2,763
+Sedan,Tesla,Blue,,19/04/2014,,5,7,26
+SUV,Ford,Black,France,07/10/2013,N/A,,4,100
+Hatchback,,Silver,South Korea,04/08/2007,,,,460
+SUV,Nissan,Orange,UK,10/10/2019,,,,325
+SUV,,Green,,29/09/2016,2,,4,946
+Van,,Black,,18/03/2012,1.2,,5,271
+Van,Chevrolet,White,Germany,23/12/2007,,4,4,615
+SUV,Toyota,Red,,07/03/2012,,,7,600
+Truck,Kia,Yellow,Germany,13/09/2024,2.2,,4,322
+,Honda,White,Japan,14/09/2021,1,,,983
+Coupe,Nissan,Black,,13/08/2017,3,,2,574
+Truck,Tesla,Blue,Japan,06/04/2023,,2,,365
+Coupe,Nissan,Silver,USA,14/05/2016,,2,2,820
+SUV,Tesla,Silver,Japan,12/08/2015,N/A,5,4,541
+Sedan,Toyota,Blue,,28/09/2023,1.5,,5,32
+,Kia,Blue,Japan,07/09/2018,2.5,,,655
+Hatchback,,Red,France,22/05/2011,N/A,3,5,88
+Wagon,,green,Italy,14/02/2016,1.2,,,151
+,Hyundai,Silver,France,30/06/2017,1.2,5,7,180
+SUV,,Silver,Italy,31/07/2011,1.5,3,7,216
+Convertible,Hyundai,Green,South Korea,19/04/2017,,3,4,984
+Coupe,Hyundai,White,South Korea,25/10/2017,1.5,4,4,124
+Hatchback,Chevrolet,Red,Germany,15/11/2016,2.5,5,2,661
+Hatchback,Hyundai,Green,Japan,11/02/2020,2.2,4,,0
+,Volkswagen,Yellow,France,10/02/2015,1.6,5,4,362
+SUV,Ford,Yellow,Italy,07/01/2010,1,,2,923
+Van,Kia,Yellow,UK,23/06/2023,2.5,,5,649
+,Toyota,Black,South Korea,20/02/2021,N/A,,4,931
+,Honda,Yellow,,26/03/2010,1.6,,,145
+,,Orange,,17/10/2021,1,,4,823
+Van,Ford,Blue,France,31/03/2010,N/A,3,2,300
+Hatchback,Chevrolet,Red,USA,17/06/2019,1.5,2,5,64
+Sedan,,Green,Germany,05/03/2007,,4,,82
+Convertible,Hyundai,White,,20-14-2020,2,,2,169
+Convertible,Tesla,Orange,South Korea,20/04/2000,1.2,4,,365
+Wagon,,White,France,22/02/2018,2.5,3,,64
+Wagon,Toyota,Blue,,20/07/2006,1.5,,2,762
+Sedan,BMW,Green,UK,21/06/2022,3,,,111
+,Nissan,Blue,USA,18/04/2022,N/A,2,5,144
+,Tesla,Brown,South Korea,20-14-2020,1.2,3,,489
+SUV,Tesla,Black,South Korea,21/03/2024,1.2,,2,0
+Van,Kia,White,South Korea,07/09/2010,1,5,,946
+Hatchback,Hyundai,Black,France,12/05/2015,N/A,,7,586
+Coupe,,Blue,Japan,17/08/2014,2.5,2,5,978
+,Volkswagen,Yellow,,01/12/2023,1.6,,4,123
+,,Green,Germany,10/02/2008,N/A,2,2,459
+Hatchback,Hyundai,Blue,,08/05/2015,1,2,5,752
+Convertible,Hyundai,Red,USA,26/03/2013,1.2,4,5,788
+,Kia,Blue,France,20-14-2020,1,2,7,62
+Truck,Tesla,White,Italy,04/10/2007,2.2,3,4,693
+Truck,Volkswagen,Red,United Kingdom,13/01/2023,,5,,425
+,BMW,Red,Germany,22/07/2023,1,5,,868
+Van,Kia,Brown,UK,19/08/2019,1.6,5,,123
+,Tesla,Red,Japan,30/11/2024,N/A,4,4,569
+Sedan,Hyundai,Green,Germany,21/06/2015,N/A,5,7,204
+Van,Volkswagen,Silver,Japan,,2.2,4,,507
+Truck,BMW,Red,Italy,13/07/2023,2.2,5,5,69
+Van,Ford,Black,Italy,28/02/2009,1.6,,7,145
+Sedan,Nissan,Red,Germany,16/06/2016,,4,7,852
+SUV,Tesla,Candy,,11/11/2022,,,,964
+,Chevrolet,Red,South Korea,15/08/2019,2.5,,2,752
+Convertible,Toyota,Red,UK,20-14-2020,2.5,5,2,571
+Hatchback,Ford,Silver,Japan,03/09/2006,1.5,3,5,196
+Truck,BMW,Red,Italy,13/07/2023,2.2,5,5,69
+,Toyota,Yellow,,,,2,7,200
+Sedan,Ford,Orange,,06/02/2024,,2,4,236
+Van,,White,USA,15/10/2019,,2,4,506
+Hatchback,Ford,Black,UK,24/04/2013,1.5,5,4,650
+Truck,Toyota,Yellow,Japan,02/11/2023,2,3,,233
+Coupe,Chevrolet,Blue,Italy,01/05/2021,2.2,5,2,759
+,Volkswagen,Yellow,South Korea,15/11/2015,1.6,,,132
+Hatchback,,Yellow,USA,12/01/2018,2.5,,,255
+Coupe,Volkswagen,Orange,Italy,10/10/2013,1.2,,4,741
+,Honda,Black,Japan,03/03/2019,N/A,4,,450
+Hatchback,Chevrolet,Red,USA,17/06/2019,1.5,2,5,64
+Convertible,Hyundai,Red,USA,26/03/2013,1.2,4,,788
+SUV,Tesla,Green,,03/07/2014,1.6,3,7,265
+Coupe,Tesla,Red,UK,28/12/2010,2.5,2,5,964
+Truck,Tesla,Orange,France,23/07/2023,3,5,2,325
+SUV,Ford,Candy,South Korea,07/11/2024,1.2,5,7,741
+,BMW,White,Germany,29/11/2014,3,3,,855
+Truck,Tesla,Black,USA,20/08/2008,,,5,0
+Coupe,Nissan,Blue,South Korea,24/01/2025,2.5,,4,248
+,Nissan,Red,South Korea,07/12/2018,1.6,4,4,499
+Sedan,Subaru,Silver,Japan,26/03/2013,1.6,4,5,333
+SUV,Honda,Yellow,,20-14-2020,1.5,,7,566
+Coupe,Kia,Green,France,12/06/2014,1.2,,,648
+Van,Honda,Red,USA,11/09/2023,N/A,4,2,658
+Truck,BMW,Blue,France,22/07/2019,N/A,,,254
+Sedan,BMW,Orange,Japan,18/06/2023,2,4,,802
+SUV,Chevrolet,White,Germany,03/07/2016,1.5,,,598
+,Hyundai,Silver,UK,13/02/2024,2.2,,2,132
+,Chevrolet,Blue,Japan,03/05/2011,,,,287
+Van,,White,USA,11/10/2005,1.2,,4,307
+Coupe,,White,Japan,09/01/2014,2,3,,35
+Van,Tesla,Yellow,United States,10/09/2017,2,2,2,168
+Convertible,Honda,Silver,USA,25/07/2013,2,2,7,943
+Wagon,Honda,Black,Japan,18/02/2010,,4,5,569
+Van,Nissan,Black,UK,09/10/2009,,,2,125
+Coupe,Volkswagen,Green,Italy,09/05/2022,2.5,2,4,301
+Convertible,Kia,Green,France,26/03/2010,2.2,5,,719
+Sedan,BMW,Candy,France,08/01/2013,N/A,3,7,952
+Truck,BMW,Red,Italy,13/07/2023,2.2,5,5,69
+Van,Volkswagen,Blue,Germany,31/02/2019,2.5,,2,415
+Hatchback,Hyundai,Red,USA,22/09/2013,2,4,5,367
+Van,BMW,Black,UK,22/09/2020,3,3,5,100
+Van,Kia,Silver,USA,12/04/2015,,4,4,231
+Convertible,Ford,Red,United States,01/06/2019,1.5,4,,75
+SUV,Honda,Green,UK,18/10/2013,,5,,134
+Hatchback,Ford,Black,UK,24/04/2013,1.5,5,4,650
+Sedan,Chevrolet,Silver,France,16/11/2017,1.2,3,,642
+Sedan,Subaru,Silver,Japan,26/03/2013,1.6,4,5,333
+,Chevrolet,Black,Germany,15/08/2005,2.5,,2,720
+,Kia,Green,Germany,25/07/2013,1.2,,7,415
+Van,Kia,Black,South Korea,04/01/2022,1,3,7,258
+Sedan,Volkswagen,Green,Japan,13/10/2015,2.2,4,2,783
+SUV,Toyota,Red,Japan,24/02/2012,,4,2,35
+Coupe,Tesla,Red,UK,28/12/2010,2.5,2,5,964
+Wagon,Kia,Blue,Germany,16/05/2012,3,2,4,525
+Coupe,Tesla,Black,Germany,13/06/2006,,5,5,632
+Convertible,Ford,Yellow,USA,11/11/2018,N/A,,7,653
+,Nissan,White,UK,23/02/2009,1,2,5,474
+Wagon,,Green,Germany,30/08/2010,2,2,5,856
+Hatchback,Volkswagen,Blue,UK,11/28/2019,1,4,,982
+SUV,,Yellow,United Kingdom,21/05/2006,2.2,5,4,959
+Coupe,Hyundai,White,USA,02/01/2025,1,3,,547
+Convertible,Peugeot,Black,France,31/12/2017,1.5,5,2,374
+Coupe,Tesla,Orange,South Korea,08/01/2022,1.2,5,2,181
+,Honda,Green,Germany,13/08/2016,1.5,4,,35
+,Tesla,Candy,France,08/03/2007,1.6,2,2,369
+Convertible,Volkswagen,Yellow,France,18/09/2012,3,,5,168
+Van,BMW,Green,Germany,13/06/2015,2,2,2,675
+SUV,Honda,Silver,UK,08/25/2014,1.5,,,596
+Convertible,Ford,Yellow,,29/08/2005,2,3,,987
+Truck,Nissan,Silver,Germany,09/06/2017,2,3,2,13
+Van,Honda,Blue,USA,06/01/2015,1.5,4,,645
+Sedan,Tesla,Black,United States,27/10/2016,1.2,,,374
+Sedan,Toyota,Orange,United Kingdom,25/08/2009,1.6,3,,596
+Truck,BMW,Green,Japan,26/01/2017,2,2,5,285
+Hatchback,,White,UK,12/19/2012,N/A,2,7,469
+,,Red,USA,17/10/2016,1,3,,674
+Sedan,Tesla,Red,Germany,12-16-2013,3,,5,289
+,BMW,Yellow,,03/08/2016,1.6,3,5,950
+,Honda,Orange,Germany,10/01/2017,,3,,343
+Van,Ford,Yellow,Italy,02/12/2020,,2,,925
+Convertible,Chevrolet,Red,Germany,23/08/2005,1.2,,5,482
+Van,,Yellow,Italy,15/08/2014,1.6,2,,756
+,Honda,Silver,France,20/12/2022,,2,7,417
+Truck,Kia,Blue,France,20/09/2012,3,5,,315
+Van,Hyundai,Yellow,France,08/01/2016,,5,,855
+Truck,Tesla,Black,United States,25/11/2010,1.5,,4,632
+,Chevrolet,Black,Italy,08/07/2013,3,,2,756
+Sedan,Chevrolet,Silver,France,16/11/2017,1.2,3,,642
+Convertible,Peugeot,Black,France,31/12/2017,1.5,5,2,374
+Truck,,Black,Japan,14/09/2017,,,4,298
+Truck,BMW,White,Italy,28/08/2014,,2,4,422
+Hatchback,Hyundai,Silver,USA,18/01/2022,N/A,4,,463
+,Chevrolet,Blue,UK,18/06/2014,,5,4,292
+Convertible,Toyota,Silver,Germany,05-17-2019,1.2,,,741
+Hatchback,Ford,Green,UK,12/04/2010,,,4,631
+Coupe,Honda,Yellow,UK,23/10/2009,N/A,4,2,99
+Sedan,Subaru,Silver,Japan,26/03/2013,1.6,4,5,333
+Coupe,Toyota,Orange,South Korea,11/08/2024,3,4,2,555
+Hatchback,Hyundai,Blue,,24/02/2010,,,,562
+Van,Chevrolet,Orange,South Korea,23/03/2013,,3,5,174
+SUV,,Yellow,Japan,12/09/2007,N/A,5,5,879
+Coupe,Ford,Yellow,Italy,14/10/2023,N/A,,,0
+Hatchback,Honda,Black,France,21/04/2007,1.6,5,5,384
+,Hyundai,Red,USA,07/06/2010,,4,,85
+Wagon,Nissan,White,Italy,07/04/2022,N/A,,5,148
+Truck,Kia,Red,Germany,03/08/2016,2,5,,652
+Truck,Volkswagen,White,United Kingdom,29/04/2007,2.2,2,7,94
+Sedan,BMW,Black,Japan,07-14-2017,3,3,,220
+Sedan,Chevrolet,Silver,France,16/11/2017,1.2,3,,642
+,Tesla,Green,Italy,04/02/2012,,2,,735
+Van,Volkswagen,Red,South Korea,21/07/2016,N/A,,4,564
+Hatchback,Tesla,Blue,Italy,03/08/2014,1,5,7,265
+SUV,BMW,White,USA,18/12/2011,2.5,,,785
+SUV,Hyundai,Black,Italy,,,2,4,412
+Truck,Hyundai,Red,UK,31/02/2019,N/A,,7,985
+,,White,UK,03/04/2021,1.2,5,2,125
+,Toyota,Red,France,04/07/2021,2,3,2,365
+,Nissan,Green,Germany,18/11/2013,1,,5,245
+Van,,Orange,South Korea,25/02/2012,2.5,2,2,724
+Wagon,Nissan,White,Japan,18/01/2018,N/A,,,564
+,Chevrolet,Silver,Germany,21/11/2010,1.6,4,7,854
+Truck,Nissan,Silver,Germany,15/06/2015,2,3,2,236
+Coupe,Chevrolet,Black,United States,07/01/2013,,4,2,154
+Sedan,,Yellow,Germany,18/02/2011,N/A,3,7,796
+Convertible,Peugeot,Black,France,31/12/2017,1.5,5,2,374
+Truck,Ford,Orange,Italy,18/10/2007,3,,2,200
+Van,Toyota,Red,United States,31/10/2017,N/A,3,,274
+Coupe,Toyota,Red,UK,28/01/2016,1.2,2,4,654
+Convertible,,Green,France,03/02/2015,1,4,5,74
+Wagon,Hyundai,Orange,Italy,05/01/2016,,2,4,159
+Van,Volkswagen,Silver,Japan,18/01/2018,unknown,4,,357
+Convertible,Ford,Silver,Italy,27/07/2014,1.2,,7,756
+SUV,Chevrolet,White,Germany,15/08/2013,,,,834
+SUV,Hyundai,Blue,Japan,15/08/2013,2.2,,7,957
+Convertible,Tesla,Black,Germany,27/07/2007,1.5,,,148
+Hatchback,Hyundai,Black,France,28/05/2012,,,7,944
+Sedan,Chevrolet,Silver,France,15/08/2013,1.2,3,,484
+Sedan,BMW,Black,Japan,17/02/2012,3,3,,654
+SUV,Hyundai,Black,Italy,07/07/2015,,2,4,680
+Coupe,Chevrolet,Blue,USA,07/01/2013,,4,2,335
+Truck,Nissan,Black,Japan,20/06/2005,1.2,3,,694
+Truck,Ford,Blue,United States,28/04/2009,1.2,2,4,315
+,,Green,Germany,10/02/2008,,2,2,823
+,Kia,Orange,Japan,07/09/2018,2.5,,,145
+Coupe,Nissan,Green,Japan,11/02/2011,,,,214
+Sedan,,Blue,UK,12-25-2016,1.2,4,5,425
+,Volkswagen,Yellow,France,10/02/2015,,5,4,783
+Hatchback,Ford,,UK,30/04/2012,,,4,433
+Wagon,Honda,Black,,18/02/2010,,4,5,317
+Convertible,Chevrolet,Red,Germany,23/08/2005,,,5,259
+Truck,Nissan,Black,Japan,20/06/2005,1.2,3,,598
+SUV,Hyundai,Blue,Japan,15/08/2013,2.2,,7,145
+,Chevrolet,Red,South Korea,15/08/2019,2.5,,2,345
+Coupe,,Blue,Italy,19/04/2008,,2,4,536
+Hatchback,Ford,Silver,Japan,03/09/2006,1.5,3,5,984
+,Nissan,Silver,Germany,18/11/2013,unknown,,5,541
+,Hyundai,Red,USA,07/06/2010,unknown,4,,21
+SUV,BMW,Silver,USA,29/03/2022,,2,7,266
+Van,Kia,White,South Korea,07/09/2010,1,5,,187
+Coupe,Nissan,Black,,13/08/2017,3,,2,27
+Convertible,Ford,Red,,01/06/2019,unknown,4,,752
+SUV,Hyundai,Black,Italy,03/12/2008,,2,4,478
+SUV,Ford,Yellow,Italy,07/01/2010,,,2,270
+Hatchback,Volkswagen,Blue,UK,31/02/2019,,4,,118
+Van,Hyundai,White,,20-14-2017,2.2,2,7,152
+Van,Honda,Yellow,USA,06/01/2015,1.5,4,,411
+,Tesla,Green,South Korea,20-14-2020,1.2,3,,263
+,Ford,White,Germany,15/01/2013,,3,,965
+Truck,Nissan,Silver,Germany,09/06/2017,2,3,2,13
+Van,Chevrolet,Orange,South Korea,15/01/2013,,3,5,514
+Wagon,Nissan,Black,United States,28/06/2022,,3,4,918
+,Tesla,Blue,South Korea,03/03/2006,,3,,364
+Truck,Nissan,Silver,Germany,15/04/2014,unknown,3,2,865
+Truck,Hyundai,Red,UK,31/02/2019,,,7,988
+Convertible,Hyundai,Green,South Korea,19/04/2017,unknown,3,4,333
+Truck,Kia,Red,Germany,03/08/2016,2,5,,496
+Van,Ford,Yellow,Italy,02/12/2020,,2,,365
+Van,BMW,Orange,Japan,24/10/2017,,4,7,725
+Truck,Volkswagen,Orange,Japan,12/07/2020,N/A,2,7,514
+Convertible,Ford,Red,USA,11/11/2018,,,7,531
